@@ -1,0 +1,10 @@
+C:\Users\Nicola\Desktop\IlViaggioDeiPuffi\IlViaggioDeiPuffi\bin\Debug\IlViaggioDeiPuffi.exe.config
+C:\Users\Nicola\Desktop\IlViaggioDeiPuffi\IlViaggioDeiPuffi\bin\Debug\IlViaggioDeiPuffi.exe
+C:\Users\Nicola\Desktop\IlViaggioDeiPuffi\IlViaggioDeiPuffi\bin\Debug\IlViaggioDeiPuffi.pdb
+C:\Users\Nicola\Desktop\IlViaggioDeiPuffi\IlViaggioDeiPuffi\obj\Debug\IlViaggioDeiPuffi.csproj.AssemblyReference.cache
+C:\Users\Nicola\Desktop\IlViaggioDeiPuffi\IlViaggioDeiPuffi\obj\Debug\IlViaggioDeiPuffi.Form1.resources
+C:\Users\Nicola\Desktop\IlViaggioDeiPuffi\IlViaggioDeiPuffi\obj\Debug\IlViaggioDeiPuffi.Properties.Resources.resources
+C:\Users\Nicola\Desktop\IlViaggioDeiPuffi\IlViaggioDeiPuffi\obj\Debug\IlViaggioDeiPuffi.csproj.GenerateResource.cache
+C:\Users\Nicola\Desktop\IlViaggioDeiPuffi\IlViaggioDeiPuffi\obj\Debug\IlViaggioDeiPuffi.csproj.CoreCompileInputs.cache
+C:\Users\Nicola\Desktop\IlViaggioDeiPuffi\IlViaggioDeiPuffi\obj\Debug\IlViaggioDeiPuffi.exe
+C:\Users\Nicola\Desktop\IlViaggioDeiPuffi\IlViaggioDeiPuffi\obj\Debug\IlViaggioDeiPuffi.pdb
